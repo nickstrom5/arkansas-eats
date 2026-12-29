@@ -298,7 +298,7 @@
   // with ADH's own note; never a grade of ours, and no list is ordered by it
   const inspectionSection = (d, p) => {
     const ins = Array.isArray(d.ins) && d.ins.length >= 3 ? d.ins : null;
-    const note = `<p class="ex-fine">The number of observations on the Arkansas Department of Health's own report. ADH gives no score or grade, and this site computes none; problems are often corrected during the inspection. ADH: "Remember this inspection is only a snapshot in time. It represents only what the inspector saw on the particular date of inspection."</p>`;
+    const note = `<p class="ex-fine">The number of observations on the Arkansas Department of Health's own report${(META.through || {}).adh ? `; our copy of its search results runs through ${esc(fmtDate(META.through.adh))}` : ""}. ADH gives no score or grade, and this site computes none; problems are often corrected during the inspection. ADH: "Remember this inspection is only a snapshot in time. It represents only what the inspector saw on the particular date of inspection."</p>`;
     const link = `<p><a href="${DPH_URL}" rel="noopener" target="_blank">Search ADH's inspection reports</a></p>`;
     if (ins) return section("Health inspections", kv("Latest inspection (ADH)", `${fmtDate(ins[1])} · ${ins[0]}`) + note + link);
     return section("Health inspections", `<p class="ex-fine">The Arkansas Department of Health inspects every food establishment in the state. This place isn't matched to an inspection in its search results, so none is shown.</p>` + link);
@@ -582,7 +582,7 @@
     if (PAGE_VER && typeof d.ver !== "string") throw new Error("core.json from before versioning");
     DV = typeof d.ver === "string" ? d.ver : "";
     GENERATED = d.generated; CAL = d.calibration || {}; SOURCES = d.srcs || []; DETAIL_FILES = d.dfiles || [];
-    META = { permits: d.permits_updated };
+    META = { permits: d.permits_updated, through: d.ins_through };
     const n = d.n, towns = new Map(), C = { ...d.cols };
     for (const [k, pairs] of Object.entries(d.sparse || {})) {   // mostly-empty columns arrive as [[index, value], ...]
       const col = new Array(n).fill(null);

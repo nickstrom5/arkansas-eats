@@ -2,7 +2,7 @@
 <html lang="en" data-base="/arkansas-eats">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-4xJjAcUhJm5ewenER0RfRh497xz5ZS8C2ESHeoRJWDc='; style-src 'sha256-LQeoZ9I06LqBJjuhpKOXelble/U4qgRtKvQ0l3Ntcd4='; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-xaxaAhpNxfJZQKIkiBeZMtqdMSdXeorZirq2cEyF1Ng='; style-src 'sha256-LQeoZ9I06LqBJjuhpKOXelble/U4qgRtKvQ0l3Ntcd4='; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arkansas Restaurant Search: Map, Cheese Dip &amp; More</title>
 <meta name="description" content="Look up 7,279 Arkansas restaurants by name, town, county, street or dish, and map 68 hand-checked places from cheese dip to catfish, with addresses.">
@@ -304,7 +304,7 @@
   </section>
   <p id="ex-loading" hidden>Loading the restaurant list…</p>
   <noscript><p>The search needs JavaScript. The guides work without it: <a href="/arkansas-eats/arkansas-cheese-dip.html">Cheese Dip Trail</a>, <a href="/arkansas-eats/arkansas-barbecue.html">Barbecue</a>, <a href="/arkansas-eats/arkansas-catfish-restaurants.html">Catfish houses</a>, <a href="/arkansas-eats/arkansas-dairy-bars-drive-ins.html">Dairy bars &amp; drive-ins</a>, <a href="/arkansas-eats/arkansas-homemade-pie.html">Homemade pie</a>, <a href="/arkansas-eats/arkansas-food-hall-of-fame.html">Food Hall of Fame</a>, <a href="/arkansas-eats/arkansas-james-beard-restaurants.html">James Beard honors</a>.</p></noscript>
-  <div id="ex-app" hidden data-ver="15e6f3c9c033">
+  <div id="ex-app" hidden data-ver="14ff625fe1bd">
     <div class="ex-controls">
       <div class="ex-guides" role="group" aria-label="Guides"><button type="button" data-g="cheesedip" aria-pressed="false">Cheese Dip Trail</button><button type="button" data-g="bbq" aria-pressed="false">Barbecue</button><button type="button" data-g="catfish" aria-pressed="false">Catfish houses</button><button type="button" data-g="dairybar" aria-pressed="false">Dairy bars &amp; drive-ins</button><button type="button" data-g="pies" aria-pressed="false">Homemade pie</button><button type="button" data-g="halloffame" aria-pressed="false">Food Hall of Fame</button><button type="button" data-g="honors" aria-pressed="false">James Beard</button><button type="button" data-g="oldest" aria-pressed="false">Oldest</button><button type="button" data-g="scores" aria-pressed="false">ADH inspections</button><button type="button" data-g="all" aria-pressed="false">All restaurants</button><button type="button" data-g="saved" aria-pressed="false">Saved</button></div>
       <div class="ex-row1">
@@ -637,7 +637,7 @@
   // with ADH's own note; never a grade of ours, and no list is ordered by it
   const inspectionSection = (d, p) => {
     const ins = Array.isArray(d.ins) && d.ins.length >= 3 ? d.ins : null;
-    const note = `<p class="ex-fine">The number of observations on the Arkansas Department of Health's own report. ADH gives no score or grade, and this site computes none; problems are often corrected during the inspection. ADH: "Remember this inspection is only a snapshot in time. It represents only what the inspector saw on the particular date of inspection."</p>`;
+    const note = `<p class="ex-fine">The number of observations on the Arkansas Department of Health's own report${(META.through || {}).adh ? `; our copy of its search results runs through ${esc(fmtDate(META.through.adh))}` : ""}. ADH gives no score or grade, and this site computes none; problems are often corrected during the inspection. ADH: "Remember this inspection is only a snapshot in time. It represents only what the inspector saw on the particular date of inspection."</p>`;
     const link = `<p><a href="${DPH_URL}" rel="noopener" target="_blank">Search ADH's inspection reports</a></p>`;
     if (ins) return section("Health inspections", kv("Latest inspection (ADH)", `${fmtDate(ins[1])} · ${ins[0]}`) + note + link);
     return section("Health inspections", `<p class="ex-fine">The Arkansas Department of Health inspects every food establishment in the state. This place isn't matched to an inspection in its search results, so none is shown.</p>` + link);
@@ -921,7 +921,7 @@
     if (PAGE_VER && typeof d.ver !== "string") throw new Error("core.json from before versioning");
     DV = typeof d.ver === "string" ? d.ver : "";
     GENERATED = d.generated; CAL = d.calibration || {}; SOURCES = d.srcs || []; DETAIL_FILES = d.dfiles || [];
-    META = { permits: d.permits_updated };
+    META = { permits: d.permits_updated, through: d.ins_through };
     const n = d.n, towns = new Map(), C = { ...d.cols };
     for (const [k, pairs] of Object.entries(d.sparse || {})) {   // mostly-empty columns arrive as [[index, value], ...]
       const col = new Array(n).fill(null);

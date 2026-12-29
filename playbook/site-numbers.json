@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-19",
+ "generated": "2026-12-29",
  "domain": "https://nickstrom5.github.io/arkansas-eats",
  "restaurants": 7279,
  "places_incl_hidden": 7602,
@@ -67,312 +67,312 @@
    "gzip": 18079
   },
   "data/core.json": {
-   "raw": 586553,
-   "gzip": 127868
+   "raw": 622982,
+   "gzip": 137960
   },
   "data/detail-arkansas-county.json": {
-   "raw": 6350,
-   "gzip": 1023
+   "raw": 8295,
+   "gzip": 1239
   },
   "data/detail-ashley-county.json": {
-   "raw": 2974,
-   "gzip": 578
+   "raw": 3990,
+   "gzip": 719
   },
   "data/detail-baxter-county.json": {
-   "raw": 14528,
-   "gzip": 2285
+   "raw": 18186,
+   "gzip": 2743
   },
   "data/detail-benton-county.json": {
-   "raw": 148094,
-   "gzip": 15591
+   "raw": 176173,
+   "gzip": 18411
   },
   "data/detail-boone-county.json": {
-   "raw": 8749,
-   "gzip": 1548
+   "raw": 10948,
+   "gzip": 1850
   },
   "data/detail-bradley-county.json": {
-   "raw": 2097,
-   "gzip": 464
+   "raw": 2800,
+   "gzip": 581
   },
   "data/detail-calhoun-county.json": {
-   "raw": 309,
-   "gzip": 180
+   "raw": 398,
+   "gzip": 223
   },
   "data/detail-carroll-county.json": {
-   "raw": 16091,
-   "gzip": 2369
+   "raw": 20143,
+   "gzip": 2780
   },
   "data/detail-chicot-county.json": {
-   "raw": 2370,
-   "gzip": 724
+   "raw": 2811,
+   "gzip": 811
   },
   "data/detail-clark-county.json": {
-   "raw": 7373,
-   "gzip": 1273
+   "raw": 9175,
+   "gzip": 1529
   },
   "data/detail-clay-county.json": {
-   "raw": 2764,
-   "gzip": 517
+   "raw": 3696,
+   "gzip": 646
   },
   "data/detail-cleburne-county.json": {
-   "raw": 6615,
-   "gzip": 1229
+   "raw": 8247,
+   "gzip": 1431
   },
   "data/detail-cleveland-county.json": {
-   "raw": 590,
-   "gzip": 180
+   "raw": 807,
+   "gzip": 236
   },
   "data/detail-columbia-county.json": {
-   "raw": 5830,
-   "gzip": 1048
+   "raw": 7424,
+   "gzip": 1251
   },
   "data/detail-conway-county.json": {
-   "raw": 5137,
-   "gzip": 1045
+   "raw": 6460,
+   "gzip": 1229
   },
   "data/detail-craighead-county.json": {
-   "raw": 54805,
-   "gzip": 5876
+   "raw": 65041,
+   "gzip": 6954
   },
   "data/detail-crawford-county.json": {
-   "raw": 12487,
-   "gzip": 1970
+   "raw": 16249,
+   "gzip": 2374
   },
   "data/detail-crittenden-county.json": {
-   "raw": 12378,
-   "gzip": 2102
+   "raw": 15614,
+   "gzip": 2464
   },
   "data/detail-cross-county.json": {
-   "raw": 3493,
-   "gzip": 717
+   "raw": 4542,
+   "gzip": 886
   },
   "data/detail-dallas-county.json": {
-   "raw": 1585,
-   "gzip": 437
+   "raw": 2024,
+   "gzip": 518
   },
   "data/detail-desha-county.json": {
-   "raw": 2679,
-   "gzip": 733
+   "raw": 3124,
+   "gzip": 829
   },
   "data/detail-drew-county.json": {
-   "raw": 4275,
-   "gzip": 885
+   "raw": 5471,
+   "gzip": 1039
   },
   "data/detail-faulkner-county.json": {
-   "raw": 55470,
-   "gzip": 6045
+   "raw": 65889,
+   "gzip": 7096
   },
   "data/detail-franklin-county.json": {
-   "raw": 4786,
-   "gzip": 924
+   "raw": 6021,
+   "gzip": 1086
   },
   "data/detail-fulton-county.json": {
-   "raw": 1247,
-   "gzip": 388
+   "raw": 1604,
+   "gzip": 464
   },
   "data/detail-garland-county.json": {
-   "raw": 57224,
-   "gzip": 6232
+   "raw": 67429,
+   "gzip": 7214
   },
   "data/detail-grant-county.json": {
-   "raw": 3148,
-   "gzip": 654
+   "raw": 4159,
+   "gzip": 799
   },
   "data/detail-greene-county.json": {
-   "raw": 11581,
-   "gzip": 1938
+   "raw": 14673,
+   "gzip": 2297
   },
   "data/detail-hempstead-county.json": {
-   "raw": 5326,
-   "gzip": 931
+   "raw": 7009,
+   "gzip": 1123
   },
   "data/detail-hot-spring-county.json": {
-   "raw": 4690,
-   "gzip": 999
+   "raw": 6019,
+   "gzip": 1177
   },
   "data/detail-howard-county.json": {
-   "raw": 2646,
-   "gzip": 550
+   "raw": 3531,
+   "gzip": 677
   },
   "data/detail-independence-county.json": {
-   "raw": 9660,
-   "gzip": 1463
+   "raw": 12217,
+   "gzip": 1765
   },
   "data/detail-izard-county.json": {
-   "raw": 1707,
-   "gzip": 465
+   "raw": 2190,
+   "gzip": 558
   },
   "data/detail-jackson-county.json": {
-   "raw": 2978,
-   "gzip": 626
+   "raw": 3819,
+   "gzip": 752
   },
   "data/detail-jefferson-county.json": {
-   "raw": 15757,
-   "gzip": 2437
+   "raw": 19887,
+   "gzip": 2862
   },
   "data/detail-johnson-county.json": {
-   "raw": 6075,
-   "gzip": 1071
+   "raw": 7900,
+   "gzip": 1271
   },
   "data/detail-lafayette-county.json": {
-   "raw": 706,
-   "gzip": 235
+   "raw": 972,
+   "gzip": 299
   },
   "data/detail-lawrence-county.json": {
-   "raw": 2422,
-   "gzip": 622
+   "raw": 3037,
+   "gzip": 730
   },
   "data/detail-lee-county.json": {
-   "raw": 1550,
-   "gzip": 516
+   "raw": 1952,
+   "gzip": 599
   },
   "data/detail-lincoln-county.json": {
-   "raw": 1303,
-   "gzip": 417
+   "raw": 1611,
+   "gzip": 499
   },
   "data/detail-little-river-county.json": {
-   "raw": 3365,
-   "gzip": 679
+   "raw": 4299,
+   "gzip": 813
   },
   "data/detail-logan-county.json": {
-   "raw": 4296,
-   "gzip": 826
+   "raw": 5496,
+   "gzip": 994
   },
   "data/detail-lonoke-county.json": {
-   "raw": 15963,
-   "gzip": 2628
+   "raw": 20275,
+   "gzip": 3111
   },
   "data/detail-madison-county.json": {
-   "raw": 2845,
-   "gzip": 582
+   "raw": 3687,
+   "gzip": 706
   },
   "data/detail-marion-county.json": {
-   "raw": 3099,
-   "gzip": 663
-  },
-  "data/detail-miller-county.json": {
-   "raw": 10503,
-   "gzip": 1715
-  },
-  "data/detail-mississippi-county.json": {
-   "raw": 10771,
-   "gzip": 1780
-  },
-  "data/detail-monroe-county.json": {
-   "raw": 2279,
-   "gzip": 574
-  },
-  "data/detail-montgomery-county.json": {
-   "raw": 1311,
-   "gzip": 363
-  },
-  "data/detail-nevada-county.json": {
-   "raw": 1005,
-   "gzip": 349
-  },
-  "data/detail-newton-county.json": {
-   "raw": 1002,
-   "gzip": 394
-  },
-  "data/detail-ouachita-county.json": {
-   "raw": 5195,
-   "gzip": 993
-  },
-  "data/detail-perry-county.json": {
-   "raw": 831,
-   "gzip": 288
-  },
-  "data/detail-phillips-county.json": {
-   "raw": 3148,
-   "gzip": 698
-  },
-  "data/detail-pike-county.json": {
-   "raw": 2833,
-   "gzip": 552
-  },
-  "data/detail-poinsett-county.json": {
-   "raw": 4680,
-   "gzip": 970
-  },
-  "data/detail-polk-county.json": {
-   "raw": 4438,
-   "gzip": 907
-  },
-  "data/detail-pope-county.json": {
-   "raw": 17914,
-   "gzip": 2857
-  },
-  "data/detail-prairie-county.json": {
-   "raw": 2101,
-   "gzip": 556
-  },
-  "data/detail-pulaski-county.json": {
-   "raw": 197546,
-   "gzip": 21778
-  },
-  "data/detail-randolph-county.json": {
-   "raw": 3478,
-   "gzip": 670
-  },
-  "data/detail-saline-county.json": {
-   "raw": 25079,
-   "gzip": 3967
-  },
-  "data/detail-scott-county.json": {
-   "raw": 3025,
-   "gzip": 571
-  },
-  "data/detail-searcy-county.json": {
-   "raw": 2133,
-   "gzip": 561
-  },
-  "data/detail-sebastian-county.json": {
-   "raw": 67433,
-   "gzip": 6899
-  },
-  "data/detail-sevier-county.json": {
-   "raw": 4646,
-   "gzip": 814
-  },
-  "data/detail-sharp-county.json": {
-   "raw": 4093,
+   "raw": 3889,
    "gzip": 795
   },
+  "data/detail-miller-county.json": {
+   "raw": 13229,
+   "gzip": 2030
+  },
+  "data/detail-mississippi-county.json": {
+   "raw": 13531,
+   "gzip": 2132
+  },
+  "data/detail-monroe-county.json": {
+   "raw": 2860,
+   "gzip": 663
+  },
+  "data/detail-montgomery-county.json": {
+   "raw": 1752,
+   "gzip": 445
+  },
+  "data/detail-nevada-county.json": {
+   "raw": 1269,
+   "gzip": 418
+  },
+  "data/detail-newton-county.json": {
+   "raw": 1268,
+   "gzip": 454
+  },
+  "data/detail-ouachita-county.json": {
+   "raw": 6426,
+   "gzip": 1167
+  },
+  "data/detail-perry-county.json": {
+   "raw": 1101,
+   "gzip": 348
+  },
+  "data/detail-phillips-county.json": {
+   "raw": 3992,
+   "gzip": 827
+  },
+  "data/detail-pike-county.json": {
+   "raw": 3710,
+   "gzip": 689
+  },
+  "data/detail-poinsett-county.json": {
+   "raw": 5874,
+   "gzip": 1154
+  },
+  "data/detail-polk-county.json": {
+   "raw": 5626,
+   "gzip": 1085
+  },
+  "data/detail-pope-county.json": {
+   "raw": 22662,
+   "gzip": 3364
+  },
+  "data/detail-prairie-county.json": {
+   "raw": 2766,
+   "gzip": 673
+  },
+  "data/detail-pulaski-county.json": {
+   "raw": 233983,
+   "gzip": 25420
+  },
+  "data/detail-randolph-county.json": {
+   "raw": 4582,
+   "gzip": 811
+  },
+  "data/detail-saline-county.json": {
+   "raw": 30905,
+   "gzip": 4576
+  },
+  "data/detail-scott-county.json": {
+   "raw": 3774,
+   "gzip": 702
+  },
+  "data/detail-searcy-county.json": {
+   "raw": 2750,
+   "gzip": 665
+  },
+  "data/detail-sebastian-county.json": {
+   "raw": 80546,
+   "gzip": 8223
+  },
+  "data/detail-sevier-county.json": {
+   "raw": 6188,
+   "gzip": 1034
+  },
+  "data/detail-sharp-county.json": {
+   "raw": 5336,
+   "gzip": 972
+  },
   "data/detail-st-francis-county.json": {
-   "raw": 5986,
-   "gzip": 1112
+   "raw": 7582,
+   "gzip": 1318
   },
   "data/detail-stone-county.json": {
-   "raw": 3436,
-   "gzip": 644
+   "raw": 4633,
+   "gzip": 793
   },
   "data/detail-union-county.json": {
-   "raw": 11473,
-   "gzip": 1914
+   "raw": 14569,
+   "gzip": 2257
   },
   "data/detail-van-buren-county.json": {
-   "raw": 3658,
-   "gzip": 755
+   "raw": 4579,
+   "gzip": 913
   },
   "data/detail-washington-county.json": {
-   "raw": 144353,
-   "gzip": 14087
+   "raw": 170307,
+   "gzip": 16666
   },
   "data/detail-white-county.json": {
-   "raw": 20979,
-   "gzip": 3173
+   "raw": 26942,
+   "gzip": 3836
   },
   "data/detail-woodruff-county.json": {
-   "raw": 1240,
-   "gzip": 394
+   "raw": 1590,
+   "gzip": 475
   },
   "data/detail-yell-county.json": {
-   "raw": 3799,
-   "gzip": 717
+   "raw": 4981,
+   "gzip": 899
   },
   "data/ids.json": {
    "raw": 94655,
-   "gzip": 55145
+   "gzip": 55146
   }
  }
 }
